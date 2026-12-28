@@ -25,7 +25,9 @@ A mod that brings back old game looks (pre-15 player lobbies). It is incomplete,
 <sup> Press F7 <sup>
 
 ## Images
-<img width="450" height="320" alt="image" src="https://github.com/user-attachments/assets/be6417ac-4b97-4772-9760-3abec71d17a5" /> <img width="500" height="320" alt="image" src="https://github.com/user-attachments/assets/5471aa6d-5110-4b35-967f-8c8bea14810c" />
+<img width="500" height="320" alt="Screenshot 2026-12-28 112548" src="https://github.com/user-attachments/assets/134680bf-fa79-448e-b449-73886e6385ef" />
+<img width="450" height="320" alt="image" src="https://github.com/user-attachments/assets/be6417ac-4b97-4772-9760-3abec71d17a5" /> 
+<img width="500" height="320" alt="image" src="https://github.com/user-attachments/assets/5471aa6d-5110-4b35-967f-8c8bea14810c" />
 
 
 
