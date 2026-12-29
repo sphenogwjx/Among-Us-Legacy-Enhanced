@@ -1,4 +1,4 @@
-# Classic-Us *(Not the one by Dlovan)*
+# Among Us Legacy <sup> fork <sup>
 
 A mod that brings back old game looks (pre-15 player lobbies). It is incomplete, I will try my best to add more stuff to it in-time (from 2 days to 2 weeks). Support on my discord (rarely online, lol): https://discord.gg/VmUHpTWyk4 
 
@@ -26,7 +26,7 @@ A mod that brings back old game looks (pre-15 player lobbies). It is incomplete,
 
 ## Images
 <img width="500" height="320" alt="Screenshot 2026-12-28 112548" src="https://github.com/user-attachments/assets/134680bf-fa79-448e-b449-73886e6385ef" />
-<img width="450" height="320" alt="image" src="https://github.com/user-attachments/assets/be6417ac-4b97-4772-9760-3abec71d17a5" /> 
+<img width="500" height="320" alt="image" src="https://github.com/user-attachments/assets/be6417ac-4b97-4772-9760-3abec71d17a5" /> 
 <img width="500" height="320" alt="image" src="https://github.com/user-attachments/assets/5471aa6d-5110-4b35-967f-8c8bea14810c" />
 
 
