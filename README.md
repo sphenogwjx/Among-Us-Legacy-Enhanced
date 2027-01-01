@@ -24,7 +24,7 @@ Our group: sphenogwjx and shot67 (we’re larping…) and AI (Gemini)
 
 - A "revert" button to go back to the new looks for troubleshooting
 
-<sup> Press F7 <sup>
+<sup> Press F7 for secret <sup>
 
 ## Images
 <img width="500" height="320" alt="Screenshot 2026-12-28 112548" src="https://github.com/user-attachments/assets/134680bf-fa79-448e-b449-73886e6385ef" />
